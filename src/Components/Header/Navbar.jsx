@@ -9,6 +9,9 @@ const Navbar = () => {
       <li>
         <a>Books</a>
       </li>
+      <li>
+        <a>Abouts</a>
+      </li>
     </>
   );
   return (
